@@ -14,6 +14,11 @@
 h1:after {
   content: "";
   animation: 6s swap infinite;
+  background-color: #1212bd;
+  color: white;
+  padding: 10px;
+  border-radius: 4px;
+  margin-left: 4px;
 }
 
 @keyframes swap {
