@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1:after {
+  content: "";
+  animation: 6s swap infinite;
+}
+
+@keyframes swap {
+  0% {
+    content: "Music";
+  }
+
+  25% {
+    content: "Sports";
+  }
+
+  50% {
+    content: "Dogs";
+  }
+
+  75% {
+    content: "Hiking";
+  }
+
+  100% {
+    content: "Music";
+  }
+}
